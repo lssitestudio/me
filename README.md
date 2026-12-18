@@ -41,4 +41,4 @@ Open `content.js` in any text editor, change the text, save and refresh the page
 
 ## Features
 
-Light and dark themes (remembers the choice), scroll progress bar, active-section nav highlighting, reveal animations, pointer-following glow, typing effect, count-up stats, filterable projects, validated contact form, accessible focus states and reduced-motion support.
+Animated network background (pauses when idle, respects reduced motion), light and dark themes (remembers the choice), scroll progress bar, active-section nav highlighting, reveal animations, pointer-following glow, typing effect, count-up stats, filterable projects, validated contact form, accessible focus states and reduced-motion support.
